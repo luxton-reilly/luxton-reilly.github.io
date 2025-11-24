@@ -1,2 +1,1 @@
-# luxton-reilly.github.io
-Personal profile
+# Personal profile
